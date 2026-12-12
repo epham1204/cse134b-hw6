@@ -39,6 +39,13 @@ fact-viewer {
     --fact-viewer-border: var(--color-border);
 }
 
+/* pass the site theme colors to the repo activity component */
+repo-activity {
+    --repo-activity-background: var(--color-surface);
+    --repo-activity-text: var(--color-text);
+    --repo-activity-border: var(--color-border);
+}
+
 /* top header - not the dialog’s header on contact.html */
 body > header {
     display: flex;

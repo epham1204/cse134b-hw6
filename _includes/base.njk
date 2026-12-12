@@ -7,9 +7,11 @@
   <title>Ethan Pham — {{ title }}</title>
   <link rel="stylesheet" href="/personal.css">
   {% if factViewer %}<link rel="stylesheet" href="/fact-viewer.css">{% endif %}
+  {% if repoActivity %}<link rel="stylesheet" href="/repo-activity.css">{% endif %}
   <script> //Placeholder for third-party analytics script </script>
   <script src="/theme.js"></script>
   {% if factViewer %}<script src="/fact-viewer.js" defer></script>{% endif %}
+  {% if repoActivity %}<script src="/repo-activity.js" defer></script>{% endif %}
   {% if formScript %}<script src="/form.js" defer></script>{% endif %}
 </head>
 <body>

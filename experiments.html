@@ -2,6 +2,7 @@
 layout: base.njk
 title: Experiments
 permalink: experiments.html
+factViewer: true
 ---
 <main>
    <h1>Experiments</h1>
@@ -43,4 +44,9 @@ permalink: experiments.html
       </article>
     </template>
   </section>
+   <section>
+    <h2>Web Component: Useless Fact Viewer</h2>
+    <button type="button" id="toggle-compact" hidden>Hide details</button>
+    <fact-viewer><noscript>Enable JavaScript to load live facts for this widget.</noscript></fact-viewer>
+   </section>
 </main>

@@ -5,6 +5,7 @@ pagination:
   size: 1
   alias: project
 permalink: "projects/{{ project.slug }}.html"
+repoActivity: true
 eleventyComputed:
   title: "{{ project.title }}"
 ---
@@ -37,6 +38,17 @@ eleventyComputed:
         {% if project.demo %}<li><a href="{{ project.demo }}">Demo</a></li>{% endif %}
       </ul>
     </section>
+
+    {% if project.repo %}
+    <section>
+      <h2>Recent activity on GitHub</h2>
+      <p>See how recently this project was worked on and what changed, loaded live from its repository.</p>
+      <button type="button" id="toggle-activity" hidden>Hide commit list</button>
+      <repo-activity repo="{{ project.repo }}">
+        <a href="https://github.com/{{ project.repo }}/commits">View the full commit history on GitHub</a>
+      </repo-activity>
+    </section>
+    {% endif %}
 
     <p><a href="/projects.html">← Back to all projects</a></p>
   </article>

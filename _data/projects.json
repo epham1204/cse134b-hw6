@@ -15,7 +15,8 @@
     "demo": "",
     "overview": "[Placeholder] This site started as plain HTML, gained a stylesheet with light and dark themes, then JavaScript for the theme toggle and contact form. It now builds with Eleventy so the navigation and footer live in one place.",
     "challenges": "[Placeholder] Keeping every page consistent while the nav and footer were copy-pasted by hand, and making relative links work for pages in subfolders.",
-    "learned": "[Placeholder] How layouts, includes and data files remove repetition, and why semantic HTML and visible keyboard focus matter."
+    "learned": "[Placeholder] How layouts, includes and data files remove repetition, and why semantic HTML and visible keyboard focus matter.",
+    "repo": "epham1204/cse134b-hw6"
   },
   {
     "slug": "fact-viewer",
@@ -29,7 +30,7 @@
     "image": "/images/placeholder.jpeg",
     "imageAlt": "Screenshot of the fact viewer component",
     "code": "https://github.com/",
-    "demo": "/index.html",
+    "demo": "/experiments.html",
     "overview": "[Placeholder] A reusable web component that fetches a random fact from the Useless Facts API. It is themed through CSS custom properties so it matches the page it sits on.",
     "challenges": "[Placeholder] Handling slow or failed network requests without leaving the component empty, and letting the page style the component from outside.",
     "learned": "[Placeholder] How custom elements manage their own lifecycle, and how to expose styling hooks with custom properties."

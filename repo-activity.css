@@ -1,0 +1,39 @@
+/* repo-activity.css
+   Styles for the <repo-activity> component.
+   The page can set these custom properties on repo-activity:
+     --repo-activity-background
+     --repo-activity-text
+     --repo-activity-border
+   Each one has a fallback, so the component is readable on its own. */
+
+/* custom elements are inline by default; block lets it form a card */
+repo-activity {
+    display: block;
+    margin-top: 1rem;
+    padding: 1rem 1.5rem;
+    border: 2px solid var(--repo-activity-border, dimgray);
+    border-radius: 0.25em;
+    background-color: var(--repo-activity-background, white);
+    color: var(--repo-activity-text, #1f1f1f);
+}
+
+/* long commit titles should wrap instead of overflowing on narrow screens */
+repo-activity li {
+    overflow-wrap: anywhere;
+}
+
+/* status message: slightly smaller than the summary line */
+repo-activity [role="status"] {
+    font-size: 1rem;
+}
+
+/* show that the button is busy while activity is loading */
+repo-activity button[aria-disabled="true"] {
+    opacity: 0.6;
+    cursor: progress;
+}
+
+/* compact mode: tighter card, on top of the list being hidden by the script */
+repo-activity[compact] {
+    padding: 0.5rem 1rem;
+}
