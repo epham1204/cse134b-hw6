@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="view-transition" content="same-origin">
+  <title>Ethan Pham — {{ title }}</title>
+  <link rel="stylesheet" href="/personal.css">
+  {% if factViewer %}<link rel="stylesheet" href="/fact-viewer.css">{% endif %}
+  <script> //Placeholder for third-party analytics script </script>
+  <script src="/theme.js"></script>
+  {% if factViewer %}<script src="/fact-viewer.js" defer></script>{% endif %}
+  {% if formScript %}<script src="/form.js" defer></script>{% endif %}
+</head>
+<body>
+  {% include "nav.njk" %}
+
+  {{ content | safe }}
+
+  {% include "footer.njk" %}
+
+  <noscript>This site works without JavaScript.</noscript>
+</body>
+</html>

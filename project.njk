@@ -1,0 +1,43 @@
+---
+layout: base.njk
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "projects/{{ project.slug }}.html"
+eleventyComputed:
+  title: "{{ project.title }}"
+---
+<main>
+  <article>
+    <h1>{{ project.title }}</h1>
+    <p><b>Tech:</b> {{ project.tech | join(" · ") }}</p>
+
+    <img src="{{ project.image }}" alt="{{ project.imageAlt }}" width="560" height="315">
+
+    <section>
+      <h2>Overview</h2>
+      <p>{{ project.overview }}</p>
+    </section>
+
+    <section>
+      <h2>Challenges</h2>
+      <p>{{ project.challenges }}</p>
+    </section>
+
+    <section>
+      <h2>What I learned</h2>
+      <p>{{ project.learned }}</p>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <ul>
+        {% if project.code %}<li><a href="{{ project.code }}">Code</a></li>{% endif %}
+        {% if project.demo %}<li><a href="{{ project.demo }}">Demo</a></li>{% endif %}
+      </ul>
+    </section>
+
+    <p><a href="/projects.html">← Back to all projects</a></p>
+  </article>
+</main>

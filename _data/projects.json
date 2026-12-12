@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "portfolio-site",
+    "title": "Personal Portfolio Site",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Eleventy"
+    ],
+    "summary": "A multi-page portfolio built from scratch over a quarter, then moved into a static site generator with shared layouts.",
+    "image": "/images/placeholder.jpeg",
+    "imageAlt": "Screenshot of the portfolio homepage",
+    "code": "https://github.com/epham1204/cse134b-hw6",
+    "demo": "",
+    "overview": "[Placeholder] This site started as plain HTML, gained a stylesheet with light and dark themes, then JavaScript for the theme toggle and contact form. It now builds with Eleventy so the navigation and footer live in one place.",
+    "challenges": "[Placeholder] Keeping every page consistent while the nav and footer were copy-pasted by hand, and making relative links work for pages in subfolders.",
+    "learned": "[Placeholder] How layouts, includes and data files remove repetition, and why semantic HTML and visible keyboard focus matter."
+  },
+  {
+    "slug": "fact-viewer",
+    "title": "Useless Fact Viewer",
+    "tech": [
+      "JavaScript",
+      "Web Components",
+      "Fetch API"
+    ],
+    "summary": "A custom element that loads a random fact from a public web API and displays it with loading and error states.",
+    "image": "/images/placeholder.jpeg",
+    "imageAlt": "Screenshot of the fact viewer component",
+    "code": "https://github.com/",
+    "demo": "/index.html",
+    "overview": "[Placeholder] A reusable web component that fetches a random fact from the Useless Facts API. It is themed through CSS custom properties so it matches the page it sits on.",
+    "challenges": "[Placeholder] Handling slow or failed network requests without leaving the component empty, and letting the page style the component from outside.",
+    "learned": "[Placeholder] How custom elements manage their own lifecycle, and how to expose styling hooks with custom properties."
+  },
+  {
+    "slug": "project-browser",
+    "title": "Project Browser Component",
+    "tech": [
+      "JavaScript",
+      "Web Components"
+    ],
+    "summary": "A custom element that lists projects from sample data, with a compact mode switched on by an attribute.",
+    "image": "/images/placeholder.jpeg",
+    "imageAlt": "Screenshot of the project browser component",
+    "code": "https://github.com/",
+    "demo": "",
+    "overview": "[Placeholder] A web component that renders a browsable list of projects, each with a name, description, tech list and link. A compact attribute switches it to a denser layout.",
+    "challenges": "[Placeholder] Re-rendering cleanly when the observed attribute changes, and keeping the links real anchors so they work with the keyboard.",
+    "learned": "[Placeholder] How observed attributes and attributeChangedCallback work, and how to design a component around its data."
+  }
+]

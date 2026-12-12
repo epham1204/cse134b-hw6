@@ -4,7 +4,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("fact-viewer.css");
   eleventyConfig.addPassthroughCopy("theme.js");
   eleventyConfig.addPassthroughCopy("fact-viewer.js");
+  eleventyConfig.addPassthroughCopy("form.js");
   eleventyConfig.addPassthroughCopy("images");
+  eleventyConfig.addPassthroughCopy("audio");
+  eleventyConfig.addPassthroughCopy("video");
 
   // The README is documentation, not a page to build
   eleventyConfig.ignores.add("README.md");
