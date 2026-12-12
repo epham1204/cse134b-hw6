@@ -1,3 +1,30 @@
+# CSE 134B HW6 — Portfolio
+
+## Deployed pages
+1. Homepage: https://illustrious-taffy-8b39ce.netlify.app/
+2. Collection index (Projects): https://illustrious-taffy-8b39ce.netlify.app/projects/
+3. Collection detail page: https://illustrious-taffy-8b39ce.netlify.app/projects/fact-viewer/
+4. Web Component page: https://illustrious-taffy-8b39ce.netlify.app/projects/portfolio-site/
+
+## Build instructions
+Requires Node.js 18 or newer (built with Node v22.20.0).
+
+Install dependencies:
+
+    npm ci
+
+Build the site into `_site/`:
+
+    npx @11ty/eleventy
+
+Preview the built site on a local server at http://localhost:8080:
+
+    npx @11ty/eleventy --serve
+
+## Rebuild checks
+- **Shared layout**: edit `_includes/footer.njk`, rebuild, and the change appears on every page.
+- **Collection**: add an entry to `_data/projects.json`, rebuild, and it appears on the Projects index and gets its own page at `/projects/<slug>/`.
+
 # Portfolio Walkthrough
 
 ## Question 1 — Visitor Task and Design Decisions
