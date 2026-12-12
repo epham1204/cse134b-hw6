@@ -1,11 +1,11 @@
 # Portfolio Walkthrough
 
 ## Question 1 — Visitor Task and Design Decisions
-1. The site is for recruiters. The task is checking on my project experience and my upkeep of pre-exisiting projects.
+1. The site is for recruiters. The task is checking on my project experience and my upkeep of pre-existing projects.
 2. The visitor would use the nav bar to go to projects and then the read more button to learn more about the project.
-3. I placed the Web Component on each project to show the most recent commits to show that I am actively upkeeping my projects or to show how I structure my commits to upkeep and maintain.
-4. **For Layout**: _includes/base.njk, nav.njk, footer.njk. **For Content**: the root .html pages and _data/projects.json. Component: repo-activity.js, repo-activity.css
-5. At build, Eleventy turns project.njk and the JSON into one HTML file per project in _site/projects/. In the browser, the component fetches commits from GitHub's API and updates teh box without a reload
+3. I placed the Web Component on each project viewers to show the most recent commits to show that I am actively upkeeping my projects or to show how I structure my commits to upkeep and maintain.
+4. **For Layout**: _includes/base.njk, nav.njk, footer.njk. **For Content**: the root .html pages and _data/projects.json. **For Component**: repo-activity.js, repo-activity.css
+5. At build, Eleventy turns project.njk and the JSON into one HTML file per project in _site/projects/. In the browser, the component fetches commits from GitHub's API and updates the box without a reload
 
 ## Question 2 — Testing and Failure Recovery
 1. **Request succeeded**: On the Personal Portfolio Site project page, the box under "Recent activity on GitHub" showed "Last updated" with the date of my newest commit, a numbered list of my 5 most recent commits with each title linking to GitHub, and the status message "Showing the 5 most recent commits."
